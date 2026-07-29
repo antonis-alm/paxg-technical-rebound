@@ -1,0 +1,10 @@
+[project]
+name = "paxg_technical_rebound"
+version = "0.1.0"
+requires-python = ">=3.12"
+dependencies = [
+    "almanak>=2.23.0",
+]
+
+[tool.almanak.run]
+interval = 60
